@@ -2,6 +2,7 @@ import Link from 'next/link'
 import CtaBanner from './CtaBanner.jsx'
 import TradingVisual from './TradingVisual.jsx'
 import { Check, ArrowRight, Icon } from './icons.jsx'
+import { REGISTER_URL } from '../data/content.js'
 
 const stats = [
   { num: '4M+', lbl: 'Registered users' },
@@ -108,9 +109,9 @@ export default function About() {
               confidence and full transparency.
             </p>
             <div className="about-cta">
-              <Link className="btn btn-primary" href="/#register">
+              <a className="btn btn-primary" href={REGISTER_URL} target="_blank" rel="noopener noreferrer">
                 Register Now <ArrowRight />
-              </Link>
+              </a>
               <Link className="btn btn-ghost" href="/how-it-works">How It Works</Link>
             </div>
           </div>

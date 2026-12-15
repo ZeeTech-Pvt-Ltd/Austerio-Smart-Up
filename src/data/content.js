@@ -2,6 +2,9 @@
 // Central content file, edit all copy in one place
 // =========================================================
 
+// Every register CTA opens this destination in a new tab.
+export const REGISTER_URL = 'https://vectorai360.com/'
+
 export const nav = [
   { label: 'Home', href: '/' },
   { label: 'About Us', href: '/about' },
@@ -324,7 +327,7 @@ export const footer = {
     { label: 'Term Of Use', href: '/terms' },
     { label: 'Privacy Policy', href: '/privacy' },
     { label: 'Risk Disclosure', href: '/risk-disclosure' },
-    { label: 'Sign Up', href: '/#register' },
+    { label: 'Sign Up', href: REGISTER_URL },
   ],
   disclaimer:
     'HIGH RISK WARNING: Trading FX, CFDs, cryptocurrencies, and other financial instruments is highly speculative, carries significant risk, and may not suit all investors. You could lose some or all of your invested capital, so never speculate with money you cannot afford to lose. All profit examples shown on this website are illustrative only and do not guarantee similar results. Austerio Smart Up operates as a technology services company, does not provide financial, investment, or legal advice, and accepts no liability for loss or damage arising from reliance on the information contained on this website. Laws governing financial activities differ around the world, and it is your sole responsibility to make sure your use of this website complies with the laws and regulations of your jurisdiction of residence.',

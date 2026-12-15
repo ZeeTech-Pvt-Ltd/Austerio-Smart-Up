@@ -1,6 +1,5 @@
-import Link from 'next/link'
 import { Icon, Check, ArrowRight } from './icons.jsx'
-import { steps, trustStrip } from '../data/content.js'
+import { steps, trustStrip, REGISTER_URL } from '../data/content.js'
 
 // `asPage` is set when this section renders as the full /how-it-works page,
 // so its heading becomes the page's single H1 (styling stays identical).
@@ -28,9 +27,9 @@ export default function HowItWorks({ asPage = false }) {
               </div>
               <h3>{step.title}</h3>
               <p>{step.text}</p>
-              <Link className="btn-link" href="/#register">
+              <a className="btn-link" href={REGISTER_URL} target="_blank" rel="noopener noreferrer">
                 {step.cta} <ArrowRight size={16} />
-              </Link>
+              </a>
             </article>
           ))}
         </div>

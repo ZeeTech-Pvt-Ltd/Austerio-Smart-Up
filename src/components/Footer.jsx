@@ -25,6 +25,15 @@ const socials = [
 
 const hrefOf = (link) => link.scroll || link.href
 
+const isExternal = (href) => /^https?:\/\//.test(href)
+
+const FooterLink = ({ href, children }) =>
+  isExternal(href) ? (
+    <a href={href} target="_blank" rel="noopener noreferrer">{children}</a>
+  ) : (
+    <Link href={href}>{children}</Link>
+  )
+
 export default function Footer() {
   return (
     <footer className="footer">
@@ -48,7 +57,7 @@ export default function Footer() {
             <h4>Company</h4>
             <ul>
               {footer.company.map((l) => (
-                <li key={l.label}><Link href={hrefOf(l)}>{l.label}</Link></li>
+                <li key={l.label}><FooterLink href={hrefOf(l)}>{l.label}</FooterLink></li>
               ))}
             </ul>
           </div>
@@ -57,7 +66,7 @@ export default function Footer() {
             <h4>Legal</h4>
             <ul>
               {footer.legal.map((l) => (
-                <li key={l.label}><Link href={hrefOf(l)}>{l.label}</Link></li>
+                <li key={l.label}><FooterLink href={hrefOf(l)}>{l.label}</FooterLink></li>
               ))}
             </ul>
           </div>

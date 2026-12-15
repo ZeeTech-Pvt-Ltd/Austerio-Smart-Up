@@ -1,6 +1,5 @@
-import Link from 'next/link'
 import { Check } from './icons.jsx'
-import { portfolio } from '../data/content.js'
+import { portfolio, REGISTER_URL } from '../data/content.js'
 
 export default function Portfolio() {
   const { eyebrow, title, titleMark, titleEnd, lead, checks, image, imageAlt, imageW, imageH } = portfolio
@@ -30,7 +29,7 @@ export default function Portfolio() {
               </li>
             ))}
           </ul>
-          <Link className="btn btn-primary" href="/#register">Get Started</Link>
+          <a className="btn btn-primary" href={REGISTER_URL} target="_blank" rel="noopener noreferrer">Get Started</a>
         </div>
       </div>
     </section>

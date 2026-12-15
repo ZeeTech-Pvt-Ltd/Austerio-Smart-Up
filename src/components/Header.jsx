@@ -5,7 +5,7 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import Logo from './Logo.jsx'
 import useScrollSpy from '../hooks/useScrollSpy.js'
-import { nav } from '../data/content.js'
+import { nav, REGISTER_URL } from '../data/content.js'
 
 export default function Header() {
   const [scrolled, setScrolled] = useState(false)
@@ -54,7 +54,7 @@ export default function Header() {
         </nav>
 
         <div className="header-actions">
-          <Link className="btn btn-primary btn-signup" href="/#register">Sign Up</Link>
+          <a className="btn btn-primary btn-signup" href={REGISTER_URL} target="_blank" rel="noopener noreferrer">Sign Up</a>
           <button
             className={`burger ${menuOpen ? 'open' : ''}`}
             onClick={() => setMenuOpen((v) => !v)}
@@ -72,7 +72,7 @@ export default function Header() {
             {item.label}
           </Link>
         ))}
-        <Link href="/#register" onClick={() => setMenuOpen(false)}>Sign Up</Link>
+        <a href={REGISTER_URL} target="_blank" rel="noopener noreferrer" onClick={() => setMenuOpen(false)}>Sign Up</a>
       </nav>
     </header>
   )

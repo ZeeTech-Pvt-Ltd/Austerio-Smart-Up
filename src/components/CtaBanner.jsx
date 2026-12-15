@@ -1,5 +1,5 @@
-import Link from 'next/link'
 import { ArrowRight } from './icons.jsx'
+import { REGISTER_URL } from '../data/content.js'
 
 export default function CtaBanner({ eyebrow, title, text, cta }) {
   return (
@@ -11,9 +11,9 @@ export default function CtaBanner({ eyebrow, title, text, cta }) {
             <h2>{title}</h2>
             <p>{text}</p>
           </div>
-          <Link className="btn btn-light" href="/#register">
+          <a className="btn btn-light" href={REGISTER_URL} target="_blank" rel="noopener noreferrer">
             {cta} <ArrowRight />
-          </Link>
+          </a>
         </div>
       </div>
     </section>

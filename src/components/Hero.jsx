@@ -3,7 +3,7 @@ import RegistrationForm from './RegistrationForm.jsx'
 import Ticker from './Ticker.jsx'
 import CountUp from './CountUp.jsx'
 import { Check, ArrowRight } from './icons.jsx'
-import { hero } from '../data/content.js'
+import { hero, REGISTER_URL } from '../data/content.js'
 
 export default function Hero() {
   return (
@@ -27,9 +27,9 @@ export default function Hero() {
           </ul>
 
           <div className="hero-cta">
-            <Link className="btn btn-primary" href="/contact">
+            <a className="btn btn-primary" href={REGISTER_URL} target="_blank" rel="noopener noreferrer">
               Register Now <ArrowRight />
-            </Link>
+            </a>
             <Link className="btn btn-ghost" href="/how-it-works">How It Works</Link>
           </div>
 

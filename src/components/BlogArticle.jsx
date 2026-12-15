@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { REGISTER_URL } from '../data/content.js'
 
 // Blog review page: "Austerio Smart Up Review, Scam or Legit?"
 // Rebuilt as an on-site article from the company's own review post, so the
@@ -163,7 +164,7 @@ export default function BlogArticle() {
           <div className="blog-cta reveal">
             <h3>Ready To Put The Platform To Work?</h3>
             <p>Join traders worldwide and let the AI scan the markets for you, around the clock.</p>
-            <Link className="btn btn-primary" href="/#register">Create Your Trading Account Now</Link>
+            <a className="btn btn-primary" href={REGISTER_URL} target="_blank" rel="noopener noreferrer">Create Your Trading Account Now</a>
           </div>
 
           {/* Benefits (numbered, 9) */}
@@ -301,7 +302,7 @@ export default function BlogArticle() {
           <div className="blog-cta reveal">
             <h3>Is Austerio Smart Up Right For You?</h3>
             <p>Start with as little as $250, no hidden fees, no subscriptions, withdraw whenever you like.</p>
-            <Link className="btn btn-primary" href="/#register">Activate Now Your Account</Link>
+            <a className="btn btn-primary" href={REGISTER_URL} target="_blank" rel="noopener noreferrer">Activate Now Your Account</a>
           </div>
         </div>
       </section>
